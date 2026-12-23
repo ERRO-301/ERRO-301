@@ -9,7 +9,7 @@ I'm currently learning **Java, JavaScript, and Python**, aiming to turn ideas in
 My GitHub is my own little **laboratory of chaos**.
 
 <p align="left">
-    <a href="https://www.youtube.com/@erro301">
+    <a href="https://www.youtube.com/@ERRO-301-YT">
         <img
             alt="YouTube"
             title="I'll post something someday, lol"
