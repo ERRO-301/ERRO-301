@@ -115,25 +115,3 @@ My GitHub is my own little **laboratory of chaos**.
 </p>
 
 <br clear="both"/>
-
----
-
-### 🔥 GitHub Streak
-
-<p align="center">
-    <img
-        alt="GitHub Streak"
-        src="https://streak-stats.demolab.com?user=ERRO-301&theme=tokyonight&hide_border=true&background=0D1117&ring=00FFFF&fire=00FFFF&currStreakLabel=00FFFF"
-    />
-</p>
-
----
-
-### 📈 Contribution Activity
-
-<p align="center">
-    <img
-        alt="GitHub Activity Graph"
-        src="https://github-readme-activity-graph.vercel.app/graph?username=ERRO-301&bg_color=0D1117&color=00FFFF&line=00FFFF&point=FFFFFF&area=true&hide_border=true"
-    />
-</p>
